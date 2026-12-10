@@ -1,0 +1,309 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Biblioteca de componentes UI Kit del Sistema de Control de Rescate y Adopción Animal">
+    <title>UI Kit - Sistema de Rescate Animal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO PRINCIPAL -->
+    <header class="header">
+
+        <div class="header-content">
+
+            <img src="../assets/img/logo-refugio.png"
+                 alt="Logo del refugio animal"
+                 class="logo">
+
+            <div>
+                <h1>Sistema de Control de Rescate y Adopción Animal</h1>
+                <p>Biblioteca de componentes de interfaz de usuario</p>
+            </div>
+
+        </div>
+
+        <!-- NAVEGACIÓN -->
+        <nav class="navbar" aria-label="Navegación principal">
+            <a href="../index.html">Inicio</a>
+            <a href="../reportar.html">Reportar Rescate</a>
+            <a href="../rescates.html">Listado de Rescates</a>
+            <a href="index.html" aria-current="page">UI Kit</a>
+        </nav>
+
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="container">
+
+        <!-- INTRODUCCIÓN -->
+        <section class="intro">
+            <h2>Biblioteca de componentes UI Kit</h2>
+
+            <p>
+                Esta biblioteca reúne los elementos visuales reutilizables
+                que se utilizarán en el Sistema de Control de Rescate y
+                Adopción Animal, manteniendo una presentación uniforme,
+                clara y accesible.
+            </p>
+        </section>
+
+        <!-- 1. PALETA DE COLORES -->
+        <section class="section">
+
+            <h2>1. Paleta de colores corporativos</h2>
+
+            <div class="color-grid">
+
+                <div class="color-card">
+                    <div class="color-sample primary"></div>
+                    <h3>Primario</h3>
+                    <p>#2E7D32</p>
+                </div>
+
+                <div class="color-card">
+                    <div class="color-sample secondary"></div>
+                    <h3>Secundario</h3>
+                    <p>#1976D2</p>
+                </div>
+
+                <div class="color-card">
+                    <div class="color-sample success"></div>
+                    <h3>Éxito</h3>
+                    <p>#388E3C</p>
+                </div>
+
+                <div class="color-card">
+                    <div class="color-sample error"></div>
+                    <h3>Error</h3>
+                    <p>#D32F2F</p>
+                </div>
+
+                <div class="color-card">
+                    <div class="color-sample warning"></div>
+                    <h3>Advertencia</h3>
+                    <p>#ED8C00</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- 2. BOTONES -->
+        <section class="section">
+
+            <h2>2. Botones reutilizables</h2>
+
+            <div class="component-box">
+
+                <button type="button" class="btn btn-primary">
+                    Registrar rescate
+                </button>
+
+                <button type="button" class="btn btn-secondary">
+                    Consultar información
+                </button>
+
+                <button type="button" class="btn btn-danger">
+                    Eliminar registro
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- 3. FORMULARIOS -->
+        <section class="section">
+
+            <h2>3. Campos de formulario</h2>
+
+            <form class="form-demo" action="#" method="get">
+
+                <div class="form-group">
+                    <label for="titulo">Título del caso</label>
+
+                    <input type="text"
+                           id="titulo"
+                           name="titulo"
+                           placeholder="Ejemplo: Rescate de un cachorro"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="especie">Especie del animal</label>
+
+                    <select id="especie" name="especie" required>
+                        <option value="">Seleccione una especie</option>
+                        <option value="perro">Perro</option>
+                        <option value="gato">Gato</option>
+                        <option value="conejo">Conejo</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="ubicacion">Ubicación del rescate</label>
+
+                    <input type="text"
+                           id="ubicacion"
+                           name="ubicacion"
+                           placeholder="Ingrese la ubicación">
+                </div>
+
+                <div class="form-group">
+                    <label for="fecha">Fecha del rescate</label>
+
+                    <input type="date"
+                           id="fecha"
+                           name="fecha">
+                </div>
+
+                <div class="form-group">
+                    <label for="descripcion">Descripción del caso</label>
+
+                    <textarea id="descripcion"
+                              name="descripcion"
+                              rows="4"
+                              placeholder="Describa la situación del animal"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="urgencia">Nivel de urgencia</label>
+
+                    <select id="urgencia" name="urgencia">
+                        <option value="">Seleccione la urgencia</option>
+                        <option value="alta">Alta</option>
+                        <option value="media">Media</option>
+                        <option value="baja">Baja</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    Enviar demostración
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- 4. TARJETAS DE ANIMALES -->
+        <section class="section">
+
+            <h2>4. Tarjetas informativas de animales</h2>
+
+            <div class="card-grid">
+
+                <!-- TARJETA DE TOBY -->
+                <article class="card">
+
+                    <img src="../assets/img/perro.jpg"
+                         alt="Fotografía del perro Toby"
+                         class="animal-photo">
+
+                    <h3>Toby</h3>
+
+                    <p><strong>Código:</strong> RES-001</p>
+                    <p><strong>Especie:</strong> Perro</p>
+                    <p><strong>Ubicación:</strong> La Playa</p>
+
+                    <span class="badge badge-high">
+                        Urgencia alta
+                    </span>
+
+                    <span class="badge badge-treatment">
+                        En tratamiento
+                    </span>
+
+                </article>
+
+                <!-- TARJETA DE LUNA -->
+                <article class="card">
+
+                    <img src="../assets/img/gato.jpg"
+                         alt="Fotografía de la gata Luna"
+                         class="animal-photo">
+
+                    <h3>Luna</h3>
+
+                    <p><strong>Código:</strong> RES-002</p>
+                    <p><strong>Especie:</strong> Gato</p>
+                    <p><strong>Ubicación:</strong> Parque Central</p>
+
+                    <span class="badge badge-low">
+                        Urgencia baja
+                    </span>
+
+                    <span class="badge badge-adoption">
+                        En adopción
+                    </span>
+
+                </article>
+
+                <!-- TARJETA DE COPITO -->
+                <article class="card">
+
+                    <img src="../assets/img/conejo.jpg"
+                         alt="Fotografía de Copito, un conejo rescatado"
+                         class="animal-photo">
+
+                    <h3>Copito</h3>
+
+                    <p><strong>Código:</strong> RES-003</p>
+                    <p><strong>Especie:</strong> Conejo</p>
+                    <p><strong>Ubicación:</strong> Centro de rescate</p>
+
+                    <span class="badge badge-medium">
+                        Urgencia media
+                    </span>
+
+                    <span class="badge badge-evaluation">
+                        En evaluación
+                    </span>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- 5. ALERTAS -->
+        <section class="section">
+
+            <h2>5. Alertas del sistema</h2>
+
+            <div class="alert alert-success" role="status">
+                Registro realizado correctamente.
+            </div>
+
+            <div class="alert alert-warning" role="alert">
+                Atención: existe un caso pendiente de evaluación.
+            </div>
+
+            <div class="alert alert-error" role="alert">
+                Error: no se pudo completar el registro.
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+
+        <p>Sistema de Control de Rescate y Adopción Animal</p>
+
+        <p>
+            Contacto: rescate@refugioanimal.org |
+            +593 99 123 4567
+        </p>
+
+        <p>UI Kit - Biblioteca de componentes reutilizables</p>
+
+    </footer>
+
+</body>
+</html>
